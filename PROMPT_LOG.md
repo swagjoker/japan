@@ -39,11 +39,33 @@ Based on these answers, Claude:
 
 ---
 
-## Prompt 3: Generate the documentation and publish to GitHub
+## Prompt 3: Generate the documentation
 
-> *(continuation of Prompt 1: the extra credit asks for the project to be committed to GitHub)*
+> *(continuation of Prompt 1: the assignment asks for a PROMPT_LOG, FEATURES and README)*
 
-**What we achieved:**
+**What we achieved:** Claude created this `PROMPT_LOG.md`, plus `FEATURES.md` and `README.md`, following the rules in the assignment.
 
-- Claude created this `PROMPT_LOG.md`, plus `FEATURES.md` and `README.md`, following the rules in the assignment.
-- Claude set the project up as a git repository so it can be pushed to GitHub for the extra credit.
+---
+
+## Prompt 4: Create the GitHub repository
+
+> do i need to put anything here?
+
+*(I sent a screenshot of GitHub's "Create a new repository" page.)*
+
+**What we achieved:** Claude explained how to fill in the form: give the repository a name, make it **Public** so my teacher can see it, and leave the README, .gitignore and license options off because the project already has a README. I created the repository `swagjoker/japan`.
+
+---
+
+## Prompt 5: Upload the project to GitHub
+
+> ok i created it. so now control the github and please help
+
+**What we achieved:** Claude used GitHub's upload page in my browser to commit the project in steps:
+
+1. The three HTML pages and the three `.md` files
+2. `css/style.css`
+3. `js/menu.js`
+4. The 20 photos in `images/`
+
+Then Claude checked that every file appears in the repository and updated this prompt log.
